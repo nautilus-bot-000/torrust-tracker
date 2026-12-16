@@ -1,0 +1,1 @@
+bot vm setup check
