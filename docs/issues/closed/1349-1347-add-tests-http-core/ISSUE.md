@@ -67,7 +67,7 @@ repository, event handler, and listener).
 
 This specification uses the completed #1348 (`udp-core`) specification as its template and applies
 its [implementation retrospective](../../closed/1348-1347-add-tests-udp-core/implementation-retrospective.md)
-and the [EPIC #1347 subissue guidelines](../1347-overhaul-packages-testing/subissue-spec-guidelines.md).
+and the [EPIC #1347 subissue guidelines](../../open/1347-overhaul-packages-testing/subissue-spec-guidelines.md).
 It adds two changes requested by the maintainer after #1348:
 
 1. **Progressive delivery.** #1348 took about a week and merged as a single large PR (#2538) that
